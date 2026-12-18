@@ -119,4 +119,16 @@ De rendre la monnaie.
 D'enregistrer et consulter les statistiques.
 De gérer les erreurs de saisie de l'utilisateur sans provoquer de dysfonctionnement.
 
+9. Utilisation de l'intelligence artificielle
+
+Dans le cadre de ce projet, nous avons utilisé une intelligence artificielle comme outil d'assistance pour nous aider dans l'organisation et la préparation du travail.
+
+Son utilisation nous a notamment permis de :
+
+- Nous aider à rédiger et organiser le README.
+- Obtenir des explications sur l'utilisation de GitHub et la gestion du dépôt.
+- Obtenir des informations et des conseils pour la préparation du développement en langage C.
+
+L'intelligence artificielle a été utilisée comme un outil d'aide et non comme un remplacement de notre travail. Les membres du groupe restent responsables du code, des choix techniques, des tests et du résultat final du projet.
+
 
