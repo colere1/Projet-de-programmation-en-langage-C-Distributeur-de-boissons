@@ -1,12 +1,13 @@
+## Fichiers
+interface.h et interface.c
+
 #ifndef INTERFACE_H
 #define INTERFACE_H
 
-/* Module Interface */
+#define NB_BOISSONS 5
 
-/* Afficher le menu principal */
-void afficher_menu(void);
+/* Affiche les boissons en stock, leur prix et les choix 8 et 9 */
+void afficher_menu(int stock[NB_BOISSONS]);
 
-/* Lire et traiter le choix de l'utilisateur */
-int lire_choix(void);
-
-#endif
+/* Lit un nombre entier ; renvoie -1 si la saisie est invalide */
+int lire_entier(void);
