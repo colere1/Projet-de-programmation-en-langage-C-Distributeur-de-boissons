@@ -64,7 +64,7 @@ Date	Travail prévu
 
 18/12/2026 – 23h59	Jalon 1 : dépôt GitHub public, README, quatre fichiers .h, Issues et fichier contenant l'adresse du dépôt.
 
-23/12/2026	Réunion de groupe et séance de programmation.
+24/12/2026	Réunion de groupe et séance de programmation.
 
 26/12/2026	Séance de programmation et préparation du Jalon 2.
 
