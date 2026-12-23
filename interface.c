@@ -1,55 +1,62 @@
+/* Module Interface - Responsable : Prénom NOM */
 #include <stdio.h>
 #include "interface.h"
 
-void afficher_menu(int stock[NB_BOISSONS])
+void afficher_menu(void)
 {
-    int prix[NB_BOISSONS] = {80, 70, 120, 110, 180}; /* centimes */
-    int i;
-
-    printf("\n===== DISTRIBUTEUR =====\n");
-    for (i = 0; i < NB_BOISSONS; i++) {
-        if (stock[i] > 0) {
-            printf("%d. ", i + 1);
-            switch (i) {
-                case 0: printf("Cappuccino"); break;
-                case 1: printf("Expresso"); break;
-                case 2: printf("Chocolat"); break;
-                case 3: printf("The citron"); break;
-                case 4: printf("Potage"); break;
-            }
-            printf(" : %d,%02d EUR\n", prix[i] / 100, prix[i] % 100);
-        }
-    }
+    printf("\n=== Distributeur de boissons ===\n");
+    printf("1. Cappuccino  0,80 EUR\n");
+    printf("2. Expresso    0,70 EUR\n");
+    printf("3. Chocolat    1,20 EUR\n");
+    printf("4. The citron  1,10 EUR\n");
+    printf("5. Potage      1,80 EUR\n");
     printf("8. Etat de la caisse\n");
     printf("9. Menu proprietaire\n");
     printf("Votre choix : ");
 }
 
-int lire_entier(void)
+int lire_choix(void)
 {
-    int valeur;
-    int resultat;
-    int c;
-    int en_trop = 0;
+    int choix;
 
-    resultat = scanf("%d", &valeur);
-
-    /* on vide le reste de la ligne */
-    c = getchar();
-    while (c != '\n' && c != EOF) {
-        en_trop = 1;
-        c = getchar();
+    while (scanf("%d", &choix) != 1)
+    {
+        while (getchar() != '\n')
+        {
+            /* on vide ce que l'utilisateur a tapé */
+        }
+        printf("Saisie invalide, entre un nombre : ");
     }
-
-    if (resultat != 1 || en_trop == 1 || valeur < 0) {
-        return -1;
-    }
-    return valeur;
+    return choix;
 }
 
-int lire_piece(void)
-
-/// suit apres ///
-
-
-
+void traiter_choix(int choix)
+{
+    switch (choix)
+    {
+        case 1:
+            printf("Cappuccino\n");
+            break;
+        case 2:
+            printf("Expresso\n");
+            break;
+        case 3:
+            printf("Chocolat\n");
+            break;
+        case 4:
+            printf("The citron\n");
+            break;
+        case 5:
+            printf("Potage\n");
+            break;
+        case 8:
+            printf("Etat de la caisse\n");
+            break;
+        case 9:
+            printf("Menu proprietaire\n");
+            break;
+        default:
+            printf("Choix invalide\n");
+            break;
+    }
+}
