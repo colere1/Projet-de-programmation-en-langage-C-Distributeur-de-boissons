@@ -1,4 +1,4 @@
-/* Module Interface - Responsable : Prénom NOM */
+/* Module Interface - Responsable : Sacha Leroy Konstantinow */
 #include <stdio.h>
 #include "interface.h"
 
