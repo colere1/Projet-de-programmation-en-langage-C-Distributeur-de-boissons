@@ -49,3 +49,7 @@ int lire_entier(void)
 
 int lire_piece(void)
 
+/// suit apres ///
+
+
+
