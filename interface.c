@@ -60,3 +60,37 @@ void traiter_choix(int choix)
             break;
     }
 }
+int demander_piece(void)
+{
+  int choix;
+  printf("Piece : 1=2EUR 2=1EUR 3=0,50 4=0,20 5=0,10 6=O,05 0=annuler : ");
+  choix = lire_choix();
+switch (choix)
+{
+    case 1: return 200;
+    case 2: return 100;
+    case 3: return 50;
+    case 4: return 20;
+    case 5: return 10;
+    case 6: return 5;
+    case 0: return 0;
+    default: return -1;
+  }
+}
+int payer_boisson(int prix)
+{
+  int total = 0;
+  int piece;
+  while (total < prix)
+  {
+      printf("Reste a payer : %d centimes\n", prix - total);
+    piece = demander_piece();
+    if (piece == O)
+    {
+      return total;  // Le client annule //
+    }
+    
+        
+
+
+  
