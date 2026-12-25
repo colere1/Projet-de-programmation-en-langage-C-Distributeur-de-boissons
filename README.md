@@ -131,4 +131,69 @@ Son utilisation nous a notamment permis de :
 
 L'intelligence artificielle a été utilisée comme un outil d'aide et non comme un remplacement de notre travail. Les membres du groupe restent responsables du code, des choix techniques, des tests et du résultat final du projet.
 
+Compte rendu de réunion du 24/12/2026
+
+Projet : Distributeur automatique de boissons en langage C
+Date : 24 décembre 2026
+Objet : Réunion de groupe et séance de programmation.
+
+1. Membres du groupe et répartition du travail
+
+Sacha Leroy Konstantinow : Module Interface
+
+Gestion du menu principal.
+Affichage des boissons et des différentes options.
+Vérification des saisies de l'utilisateur.
+Développement de l'interface de paiement.
+
+Compte rendu du travail réalisé :
+
+Création de l'interface principale avec l'affichage de toutes les boissons disponibles et leurs prix.
+Ajout d'un accès au menu administrateur.
+Mise en place de la sélection des boissons à l'aide d'une boucle while et de l'instruction break.
+Début du développement de la demande de mot de passe pour accéder au menu administrateur.
+Gestion des erreurs de saisie : si l'utilisateur entre une lettre ou un numéro incorrect, le programme affiche un message d'erreur et lui demande de saisir à nouveau un numéro valide.
+Mathieu : Module Caisse
+
+Gestion des paiements.
+Vérification des sommes reçues.
+Calcul de la monnaie à rendre.
+Validation des transactions.
+
+Compte rendu du travail réalisé :
+
+....................................................................................
+
+....................................................................................
+
+....................................................................................
+
+Mattheo : Module Boissons
+
+Gestion des boissons disponibles et des prix.
+Vérification des stocks.
+Mise à jour des quantités après une vente.
+
+Compte rendu du travail réalisé :
+
+....................................................................................
+
+....................................................................................
+
+....................................................................................
+
+Yvann : Module Statistiques
+
+Enregistrement des ventes.
+Calcul du nombre de boissons vendues.
+Calcul du montant total des ventes.
+Affichage des statistiques.
+
+Compte rendu du travail réalisé :
+
+....................................................................................
+
+....................................................................................
+
+....................................................................................
 
