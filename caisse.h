@@ -1,12 +1,16 @@
 #ifndef CAISSE_H
 #define CAISSE_H
 
-/* Module Caisse */
+#define NB_PIECES 6
 
-/* Effectuer le paiement */
-int effectuer_paiement(float prix);
+typedef struct {
+    int quantites[NB_PIECES];
+} Caisse;
 
-/* Calculer la monnaie à rendre */
-float calculer_monnaie(float montant_recu, float prix);
+int initialiser_caisse(int caisse[]);
+void afficher_caisse(const int caisse[]);
+int calculer_monnaie(const int disponible[],
+                     int montant, int rendu[]);
+int payer_boisson(int prix, int caisse[]);
 
 #endif
