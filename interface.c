@@ -89,6 +89,16 @@ int payer_boisson(int prix)
     {
       return total;  // Le client annule //
     }
+    if (piece ==-1){
+        printf("Piece invalide\n");
+    }
+    else{
+    total = total + piece;
+    }
+  }
+    return total;
+}
+    
     
     
         
