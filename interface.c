@@ -63,7 +63,7 @@ void traiter_choix(int choix)
 int demander_piece(void)
 {
   int choix;
-  printf("Piece : 1=2EUR 2=1EUR 3=0,50 4=0,20 5=0,10 6=O,05 0=annuler : ");
+  printf("Piece : 1=2EUR 2=1EUR 3=0,50 4=0,20 5=0,10 6=0,05 0=annuler : ");
   choix = lire_choix();
 switch (choix)
 {
