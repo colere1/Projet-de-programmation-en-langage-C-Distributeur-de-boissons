@@ -207,11 +207,7 @@ Mathieu : Module Caisse
 
 Compte rendu du travail réalisé :
 
-....................................................................................
-
-....................................................................................
-
-....................................................................................
+J'ai développé le module Caisse du distributeur de boissons en langage C. J'ai créé les fonctions permettant d'initialiser le fond de caisse, d'afficher les pièces disponibles, de gérer les paiements, de calculer le rendu de monnaie et de rembourser le client si nécessaire. J'ai également participé à l'intégration de mon module dans le programme principal et vérifié son fonctionnement en réalisant une vente avec rendu de monnaie sur GitHub Codespaces.
 
 Mattheo : Module Boissons
 
