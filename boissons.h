@@ -1,15 +1,19 @@
+
 #ifndef BOISSONS_H
 #define BOISSONS_H
 
-/* Module Boissons */
+#define NB_BOISSONS 5
 
-/* Afficher les boissons disponibles */
-void afficher_boissons(void);
+typedef struct {
+    char nom[20];
+    int prix;
+    int stock;
+} Boisson;
 
-/* Vérifier la disponibilité d'une boisson */
-int verifier_stock(int numero_boisson);
-
-/* Mettre à jour le stock */
-void mettre_a_jour_stock(int numero_boisson);
+void initialiserBoissons(Boisson boissons[]);
+void afficherBoissons(Boisson boissons[]);
+int acheterBoisson(Boisson boissons[], int choix);
+void approvisionnerBoisson(Boisson boissons[], int choix, int quantite);
 
 #endif
+
