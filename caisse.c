@@ -58,10 +58,3 @@ int calculer_monnaie(const int disponible[],
 
     return montant == 0;
 }
-
-
-
-    return 1;
-}
-
-
