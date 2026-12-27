@@ -77,28 +77,7 @@ switch (choix)
     default: return -1;
   }
 }
-int payer_boisson(int prix)
-{
-  int total = 0;
-  int piece;
-  while (total < prix)
-  {
-      printf("Reste a payer : %d centimes\n", prix - total);
-    piece = demander_piece();
-    if (piece == 0)
-    {
-      return total;  // Le client annule //
-    }
-    if (piece ==-1){
-        printf("Piece invalide\n");
-    }
-    else{
-    total = total + piece;
-    }
-  }
-    return total;
-}
-    
+
     
     
         
