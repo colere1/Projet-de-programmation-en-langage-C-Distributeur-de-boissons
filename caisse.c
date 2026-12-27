@@ -64,4 +64,4 @@ int calculer_monnaie(const int disponible[],
     return 1;
 }
 
-Envoyé à partir de Outlook pour iOS
+
