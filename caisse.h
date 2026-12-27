@@ -3,10 +3,8 @@
 
 /* Module Caisse */
 
-/* Effectuer le paiement */
-int effectuer_paiement(float prix);
-
-/* Calculer la monnaie à rendre */
-float calculer_monnaie(float montant_recu, float prix);
+int initialiser_caisse(int caisse[]);
+void afficher_caisse(const int caisse[]);
+int calculer_monnaie(const int disponible[], int montant, int rendu[]);
 
 #endif
