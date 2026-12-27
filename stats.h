@@ -1,12 +1,19 @@
 #ifndef STATS_H
 #define STATS_H
 
-/* Module Statistiques */
+#define NB_JOURS 7
+#define NB_BOISSONS 5
 
-/* Afficher les statistiques des ventes */
-void afficher_statistiques(void);
+/* Initialiser les statistiques */
+void initialiser_statistiques(void);
 
 /* Enregistrer une vente */
-void enregistrer_vente(void);
+void enregistrer_vente(int jour, int boisson);
+
+/* Afficher les statistiques */
+void afficher_statistiques(int jour);
+
+/* Afficher le bilan de la semaine */
+void afficher_bilan_semaine(void);
 
 #endif
