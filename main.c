@@ -4,7 +4,7 @@
 #include "caisse.h"
 #include "stats.h"
 
-void vendre(int caisse[], int prix)
+void vendre(int caisse[], int prix, int boisson)
 {
     int valeurs[6] = {200, 100, 50, 20, 10, 5};
     int recu[6] = {0};
@@ -37,7 +37,8 @@ void vendre(int caisse[], int prix)
     {
         for (i = 0; i < 6; i++)
             caisse[i] = caisse[i] - rendu[i];
-        printf("Boisson servie, monnaie : %d centimes\n", total - prix);
+        enregistrer_vente(0, boisson);
+        
     }
     else
     {
