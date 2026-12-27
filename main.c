@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include "interface.h"
 #include "caisse.h"
+#include "stats.h"
 
 void vendre(int caisse[], int prix)
 {
