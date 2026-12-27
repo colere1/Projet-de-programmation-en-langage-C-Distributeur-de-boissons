@@ -50,6 +50,7 @@ void vendre(int caisse[], int prix, int boisson)
 
 int main(void)
 {
+    initialiser_statistiques();
     int prix[] = {80, 70, 120, 110, 180};
     int caisse[6];
     int choix;
@@ -64,7 +65,7 @@ int main(void)
         if (choix != 0)
             traiter_choix(choix);
         if (choix >= 1 && choix <= 5)
-            vendre(caisse, prix[choix - 1]);
+           vendre(caisse, prix[choix - 1], choix - 1);
         if (choix == 8)
             afficher_caisse(caisse);
     } while (choix != 0);
