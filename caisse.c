@@ -130,5 +130,3 @@ int payer_boisson(int prix, int caisse[])
 
     return 1;
 }
-
-Envoyé à partir de Outlook pour iOS
