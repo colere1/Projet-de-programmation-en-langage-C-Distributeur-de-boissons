@@ -66,8 +66,6 @@ Date	Travail prévu
 
 24/12/2026	Réunion de groupe et séance de programmation.
 
-26/12/2026	Séance de programmation et préparation du Jalon 2.
-
 27/12/2026 – 23h59	Jalon 2 : version étiquetée, compilable et permettant une vente complète.
 
 30/12/2026	Conférence de groupe et suivi de l'avancement.
@@ -159,6 +157,53 @@ Gestion des paiements.
 Vérification des sommes reçues.
 Calcul de la monnaie à rendre.
 Validation des transactions.
+
+Compte rendu du travail réalisé :
+
+....................................................................................
+
+....................................................................................
+
+....................................................................................
+
+Mattheo : Module Boissons
+
+Gestion des boissons disponibles et des prix.
+Vérification des stocks.
+Mise à jour des quantités après une vente.
+
+Compte rendu du travail réalisé :
+
+....................................................................................
+
+....................................................................................
+
+....................................................................................
+
+Yvann : Module Statistiques
+
+Enregistrement des ventes.
+Calcul du nombre de boissons vendues.
+Calcul du montant total des ventes.
+Affichage des statistiques.
+
+
+Compte rendu de réunion du 27/12/2026
+
+Projet : Distributeur automatique de boissons en langage C
+Date : 24 décembre 2026
+Objet : Réunion de groupe et séance de programmation.
+
+1. Membres du groupe et répartition du travail
+
+Sacha Leroy Konstantinow : Module Interface
+Compte rendu du travail réalisé :
+
+J’ai modifié mon code afin de le rendre compatible avec celui de Matien, notamment au niveau de la gestion des ventes, du calcul des prix et du remboursement de la monnaie. J’ai également ajouté une fonctionnalité permettant à l’utilisateur de quitter le distributeur à tout moment.
+
+De plus, j’ai réorganisé la fonction main() afin d’éviter les conflits entre les différentes parties de notre code et de faciliter l’intégration des modules développés par chaque membre du groupe. Ces modifications permettent d’améliorer le fonctionnement général du distributeur et d’assurer une meilleure coordination entre nos programmes.
+Mathieu : Module Caisse
+
 
 Compte rendu du travail réalisé :
 
