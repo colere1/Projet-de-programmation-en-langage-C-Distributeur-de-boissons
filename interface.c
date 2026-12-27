@@ -12,6 +12,7 @@ void afficher_menu(void)
     printf("5. Potage      1,80 EUR\n");
     printf("8. Etat de la caisse\n");
     printf("9. Menu proprietaire\n");
+    printf("0. Quitter\n");
     printf("Votre choix : ");
 }
 
