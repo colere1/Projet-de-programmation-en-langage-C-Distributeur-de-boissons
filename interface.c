@@ -119,7 +119,7 @@ int menu_proprietaire(int caisse[])
             }
         }
         else if (choix == 2)
-            printf("Bilan pas encore disponible\n");
+           return 2;
         else if (choix == 3)
             return 1;
         else if (choix != 0)
