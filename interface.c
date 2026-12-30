@@ -1,6 +1,7 @@
 /* Module Interface - Responsable : Sacha Leroy Konstantinow */
 #include <stdio.h>
 #include "interface.h"
+#include "caisse.h"
 
 void afficher_menu(void)
 {
@@ -77,7 +78,56 @@ switch (choix)
     default: return -1;
   }
 }
+int definir_code(void)
+{
+    printf("Choisissez le code proprietaire (chiffres) : ");
+    return lire_choix();
+}
 
+int verifier_code(int code)
+{
+    printf("Code proprietaire : ");
+    if (lire_choix() == code)
+        return 1;
+    printf("Code incorrect\n");
+    return 0;
+}
+
+/* renvoie 1 pour arreter la machine */
+int menu_proprietaire(int caisse[])
+{
+    int choix, i;
+    int ajout[6];
+
+    do
+    {
+        printf("\n1. Approvisionner la caisse\n");
+        printf("2. Cloturer la journee\n");
+        printf("3. Arreter la machine\n");
+        printf("0. Retour\n");
+        printf("Votre choix : ");
+        choix = lire_choix();
+
+        if (choix == 1)
+        {
+            printf("Pieces a ajouter\n");
+            if (initialiser_caisse(ajout))
+            {
+                for (i = 0; i < 6; i++)
+                    if (ajout[i] > 0)
+                        caisse[i] = caisse[i] + ajout[i];
+            }
+        }
+        else if (choix == 2)
+            printf("Bilan pas encore disponible\n");
+        else if (choix == 3)
+            return 1;
+        else if (choix != 0)
+            printf("Choix invalide\n");
+    } while (choix != 0);
+
+    return 0;
+}
     
     
         
